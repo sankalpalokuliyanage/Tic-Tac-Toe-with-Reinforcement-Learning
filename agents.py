@@ -64,3 +64,9 @@ class QLearningAgent(RandomAgent):
         key = self.key(state, action)
         old = self.q.get(key, 0.0)
         self.q[key] = old + self.alpha * (target - old)
+
+
+class SymmetricAgent(QLearningAgent):
+    def key(self, state, action):
+        from symmetry import canonical
+        return canonical(*super().key(state, action))
