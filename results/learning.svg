@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430">
+<rect width="960" height="430" rx="24" fill="#101c34"/>
+<text x="42" y="48" fill="#64f1cb" font-size="17" font-family="Arial,sans-serif" text-anchor="start">SELF-PLAY    /    TIC-TAC-TOE</text>
+<text x="42" y="95" fill="#eef4ff" font-size="29" font-family="Arial,sans-serif" text-anchor="start">Draw rate against Minimax</text>
+<text x="91" y="348" fill="#eef4ff" font-size="16" font-family="Arial,sans-serif" text-anchor="end">0%</text>
+<path d="M105 342h440" stroke="#394966"/>
+<text x="91" y="248" fill="#eef4ff" font-size="16" font-family="Arial,sans-serif" text-anchor="end">50%</text>
+<path d="M105 242h440" stroke="#394966"/>
+<text x="91" y="148" fill="#eef4ff" font-size="16" font-family="Arial,sans-serif" text-anchor="end">100%</text>
+<path d="M105 142h440" stroke="#394966"/>
+<polyline points="105.0,314.0 107.2,323.6 116.0,268.4 127.0,296.0 160.0,216.4 215.0,173.6 325.0,144.0 435.0,142.0 545.0,142.0" fill="none" stroke="#64f1cb" stroke-width="4"/>
+<circle cx="105.0" cy="314.0" r="5" fill="#64f1cb"/>
+<circle cx="107.2" cy="323.6" r="5" fill="#64f1cb"/>
+<circle cx="116.0" cy="268.4" r="5" fill="#64f1cb"/>
+<circle cx="127.0" cy="296.0" r="5" fill="#64f1cb"/>
+<circle cx="160.0" cy="216.4" r="5" fill="#64f1cb"/>
+<circle cx="215.0" cy="173.6" r="5" fill="#64f1cb"/>
+<circle cx="325.0" cy="144.0" r="5" fill="#64f1cb"/>
+<circle cx="435.0" cy="142.0" r="5" fill="#64f1cb"/>
+<circle cx="545.0" cy="142.0" r="5" fill="#64f1cb"/>
+<text x="105" y="372" fill="#eef4ff" font-size="16" font-family="Arial,sans-serif" text-anchor="middle">0k</text>
+<text x="215" y="372" fill="#eef4ff" font-size="16" font-family="Arial,sans-serif" text-anchor="middle">5k</text>
+<text x="325" y="372" fill="#eef4ff" font-size="16" font-family="Arial,sans-serif" text-anchor="middle">10k</text>
+<text x="435" y="372" fill="#eef4ff" font-size="16" font-family="Arial,sans-serif" text-anchor="middle">15k</text>
+<text x="545" y="372" fill="#eef4ff" font-size="16" font-family="Arial,sans-serif" text-anchor="middle">20k</text>
+<text x="325" y="405" fill="#64f1cb" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">Training games</text>
+<text x="635" y="48" fill="#ffbd72" font-size="17" font-family="Arial,sans-serif" text-anchor="start">Q VALUES    /    X TO MOVE</text>
+<rect x="635" y="82" width="86" height="86" rx="12" fill="#233451"/>
+<text x="678" y="134" fill="#eef4ff" font-size="32" font-family="Arial,sans-serif" text-anchor="middle">X</text>
+<rect x="729" y="82" width="86" height="86" rx="12" fill="#233451"/>
+<text x="772" y="134" fill="#eef4ff" font-size="32" font-family="Arial,sans-serif" text-anchor="middle">X</text>
+<rect x="823" y="82" width="86" height="86" rx="12" fill="rgb(40,161,100)"/>
+<text x="866" y="134" fill="#eef4ff" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">+1.00</text>
+<rect x="635" y="176" width="86" height="86" rx="12" fill="#233451"/>
+<text x="678" y="228" fill="#eef4ff" font-size="32" font-family="Arial,sans-serif" text-anchor="middle">O</text>
+<rect x="729" y="176" width="86" height="86" rx="12" fill="#233451"/>
+<text x="772" y="228" fill="#eef4ff" font-size="32" font-family="Arial,sans-serif" text-anchor="middle">O</text>
+<rect x="823" y="176" width="86" height="86" rx="12" fill="rgb(40,84,100)"/>
+<text x="866" y="228" fill="#eef4ff" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">+0.22</text>
+<rect x="635" y="270" width="86" height="86" rx="12" fill="rgb(40,76,100)"/>
+<text x="678" y="322" fill="#eef4ff" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">+0.14</text>
+<rect x="729" y="270" width="86" height="86" rx="12" fill="rgb(103,62,100)"/>
+<text x="772" y="322" fill="#eef4ff" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">-0.45</text>
+<rect x="823" y="270" width="86" height="86" rx="12" fill="rgb(115,62,100)"/>
+<text x="866" y="322" fill="#eef4ff" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">-0.54</text>
+<text x="772" y="398" fill="#ffbd72" font-size="18" font-family="Arial,sans-serif" text-anchor="middle">Top right wins immediately</text>
+</svg>
