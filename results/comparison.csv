@@ -1,0 +1,9 @@
+agent,opponent,wins,draws,losses,mean_reward,entries
+Random,Random,235,62,203,0.064,0
+Random,Minimax,0,70,430,-0.86,0
+Q vs random,Random,468,29,3,0.93,12017
+Q vs random,Minimax,0,480,20,-0.04,12017
+Self-play,Random,471,29,0,0.942,14358
+Self-play,Minimax,0,499,1,-0.002,14358
+Symmetric,Random,441,59,0,0.882,2096
+Symmetric,Minimax,0,500,0,0.0,2096
